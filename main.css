@@ -1,0 +1,29 @@
+
+/* Navigation Menu */
+.navmenu {
+    display: flex;
+    align-items: center;
+}
+
+/* Flex container for the list items */
+.menu-items {
+    display: flex;
+    list-style: none; /* Removes bullet points */
+    gap: 40px; /* Space between navigation links */
+    margin: 0;
+    padding: 0;
+}
+
+/* Individual navigation link styling */
+.menu-item a {
+    text-decoration: none; /* Removes underline */
+    color: #064F72;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 1.2rem;
+}
+
+/* Hover effect */
+.menu-item a:hover {
+    color: #007bff; /* Highlight color on hover */
+}
